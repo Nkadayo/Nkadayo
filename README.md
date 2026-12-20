@@ -37,11 +37,11 @@
 
 I am a Computer Science student passionate about software engineering, Artificial Intelligence, automation, and building intelligent applications.
 
-I enjoy using Python to automate repetitive tasks, develop backend applications, interact with APIs, and explore modern AI technologies.
+I employ Python to automate repetitive tasks, develop backend applications and  interact with APIs.
 
 My current learning journey focuses on LLM Engineering, Generative AI, Retrieval-Augmented Generation (RAG), AI Agents, and building reliable AI-powered applications.
 
-I am also planning to explore Rust for systems programming and performance-oriented software development.
+I am also planning to explore Rust for inference and data pipelines.
 
 ### 🎯 My Interests
 
@@ -81,30 +81,9 @@ My primary programming language and current development focus.
 
 An upcoming area of learning and exploration.
 
-Rust Foundations
 
-- Variables, data types, and functions.
-- Structs and enums.
-- Ownership and borrowing.
-- Error handling (Result and Option).
-- Pattern matching and traits.
-  
- Systems & Automation
-  
-- File and directory handling.
-- Process management.
-- Linux commands and shell integration.
-- CLI application development.
-- JSON, TOML, and YAML serialization.
-- Stage 3 — Async Rust
-- Tokio and asynchronous programming.
-- Futures and concurrency.
-- Threads and channels.
-- HTTP clients and API integration.
-- Background tasks.
-  
-AI Integration
-  
+LLMs 
+
 - LLM API integration.
 - Prompt handling and context management.
 - JSON and structured responses.
@@ -119,10 +98,7 @@ AI Systems
 - Function and tool calling.
 - Model Context Protocol (MCP).
 
- Projects
-
-- Build Rust-powered automation tools.
-- Develop AI-powered applications.
+ 
 
 
 ---
@@ -219,11 +195,7 @@ AI Systems
 - Token and infrastructure cost monitoring.
 - Progressive rollouts and incident response.
 
-### 07. Advanced AI Topics
-- Supervised Fine-Tuning (SFT).
-- PEFT, LoRA and QLoRA.
-- Quantization.
-- Knowledge distillation.
+
 
 ### 08. Rust Programming
 - Rust fundamentals.
@@ -284,16 +256,7 @@ Projects I aim to build and showcase:
 
 ---
 
-## 🌱 My Development Philosophy
 
-- Understand the fundamentals before using abstractions.
-- Build real projects instead of only following tutorials.
-- Write clean, maintainable and testable code.
-- Understand how systems work internally.
-- Use AI responsibly as an engineering tool.
-- Keep learning, experimenting and improving.
-
----
 
 ## 🤝 Connect With Me
 
