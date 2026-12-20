@@ -123,9 +123,7 @@ AI Systems
 
 - Build Rust-powered automation tools.
 - Develop AI-powered applications.
-- Integrate Rust with Python.
-- Deploy and monitor applications.
-- Build scalable and reliable intelligent systems.
+
 
 ---
 
