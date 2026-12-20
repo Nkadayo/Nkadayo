@@ -268,11 +268,6 @@ Projects I aim to build and showcase:
 
 *These are project ideas and learning goals. Completed projects will be highlighted as I build them.*
 
----
-
-## 📜 Certifications & Achievements
-
-
 
 ---
 
