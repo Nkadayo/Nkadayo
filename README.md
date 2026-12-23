@@ -35,7 +35,7 @@
 
 ## 🚀 About Me
 
-I am a Computer Science student passionate about software engineering, Artificial Intelligence, automation, and building intelligent applications.
+I am a Computer Science student passionate about software engineering particularly Artificial Intelligence, automation, and building intelligent applications.
 
 I employ Python to automate repetitive tasks, develop backend applications and  interact with APIs.
 
