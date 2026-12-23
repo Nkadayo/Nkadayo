@@ -29,7 +29,7 @@
   
 <p align="center">
   <a href="https://www.linkedin.com/in/oloishiro-kauki">
-    <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=blue" alt="LinkedIn"/>
   </a>
   
   <a href="mailto:nkadayokauki3@gmail.com">
