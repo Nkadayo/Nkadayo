@@ -226,7 +226,7 @@ Areas of exploration:
 
 ## 💡 Featured Projects
 
-Projects I aim to build and showcase:
+Projects I have built:
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -238,7 +238,7 @@ Projects I aim to build and showcase:
 | AI Agent | Intelligent assistant with external tools | Python, LLMs, MCP |
 | Rust CLI Tool | Exploring command-line applications | Rust |
 
-*These are project ideas and learning goals. Completed projects will be highlighted as I build them.*
+*These are project ideas and learning goals.*
 
 
 ---
