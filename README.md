@@ -209,7 +209,7 @@ AI Systems
 
 ## ⚙️ Python & Linux Automation
 
-I am interested in using Python to simplify Linux administration and automate repetitive technical tasks.
+I am also interested in using Python to simplify Linux administration and automate repetitive technical tasks.
 
 Areas of exploration:
 
